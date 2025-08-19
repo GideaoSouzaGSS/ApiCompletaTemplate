@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Gideão Souza",
+  "classifications": [ "Web", "API", "Solution", "C#" ],
+  "identity": "TodoApp.CSharp.Template",
+  "name": "API Completa com Testes de Integração",
+  "shortName": "todo-start", 
+  "sourceName": "TodoApp", 
+  
+  "tags": {
+    "language": "C#",
+    "type": "solution" 
+  }
+}
